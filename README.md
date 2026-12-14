@@ -34,3 +34,13 @@ Il software richiede che Ollama sia installato sul sistema operativo:
 2. Apri il tuo terminale (Prompt dei comandi o PowerShell) e scarica il modello locale ottimizzato per questo agente eseguendo:
 ```bash
    ollama run gemma4:e4b
+
+## ☕ Sostieni il progetto
+
+Se questo strumento ti è utile, puoi offrirmi un caffè: mi aiuta a continuare a sviluppare.
+
+[![Sostienimi su Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/screemerss)
+
+## 📄 Licenza
+
+Rilasciato con [licenza MIT](LICENSE). Di **screemerssoftware**.
